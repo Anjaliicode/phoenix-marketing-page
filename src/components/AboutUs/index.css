@@ -1,0 +1,728 @@
+.topLevel{
+    padding-top:57px;
+    padding-left:110px;
+    padding-right:100px;
+    background-color:#F0F6ED;
+}
+.font-inter{
+    font-family: Inter;
+}
+.welcomePhoenixText{
+
+font-size: 60px;
+font-weight: 700;
+line-height: 72.61px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+}
+.revolTransText{
+    font-family: Inter;
+font-size: 16px;
+font-weight: 400;
+line-height: 27px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:#565656;
+}
+.levelTwo{
+    margin-top:81px;
+    padding-left:6%;
+    padding-right:6%;
+}
+.levelThree{
+    /* margin-top:64px; */
+    padding-left:6%;
+    padding-right:6%; 
+}
+.levelFour{
+    margin-top:-100px;
+    padding-left:6%;
+    padding-right:6%; 
+}
+.levelFive{
+    /* margin-top:80px; */
+    padding-left:6%;
+    padding-right:6%;  
+    padding-top:60px;
+    padding-left:8%;
+    padding-right:8%;
+    padding-bottom:60px;
+    background-color:#020064;
+}
+.levelSix{
+    margin-top:60px;
+    padding-left:15%;
+    padding-right:15%;
+}
+.aboutUsText{
+    font-family: Inter;
+font-size: 36px;
+font-weight: 500;
+line-height: 63.98px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:#100A5C;
+}
+.aboutUsMissionText{
+    font-family: Inter;
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 63.98px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color:#100A5C; 
+}
+.visionText{
+    font-family: Inter;
+font-size: 36px;
+font-weight: 500;
+line-height: 63.98px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+}
+.aboutTextDesc{
+    font-family: Inter;
+font-size: 16px;
+font-weight: 400;
+line-height: 24.2px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:#565656;
+}
+.visionTextDesc {
+    font-family: Inter;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24.2px;
+    text-align: left; /* Corrected value */
+    text-underline-position: auto; /* Use 'auto' or remove if not needed */
+    text-decoration-skip-ink: none; /* Optional, depending on your needs */
+    color: #565656;
+}
+.valuesText{
+    font-family: Inter;
+font-size: 36px;
+font-weight: 500;
+line-height: 63.98px;
+text-align: center;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+}
+.intText{
+    font-family: Inter;
+font-size: 24px;
+font-weight: 700;
+line-height: 32px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:white;
+}
+.imageContValues{
+    width:101px;
+    padding-left:25px;
+    padding-right:25px;
+    padding-top:25px;
+    padding-bottom:25px;
+    border-radius:10px;
+    background-color:#353383;
+    
+
+}
+.descValText{
+    font-family: Inter;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:white;
+margin-top:16px;
+}
+.marginVal{
+    display:flex;
+    flex-direction:row;
+    margin-top:50px;
+    gap:60px;
+}
+.chooseText{
+    font-family: Inter;
+font-size: 36px;
+font-weight: 500;
+line-height: 63.98px;
+text-align: center;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+}
+.belowChooseText{
+    margin-top:80px;
+    gap:60px;
+}
+.chooseRows{
+    gap:60px;
+    height:220px;
+}
+.chooseOutCont1{
+    padding-top:33px;
+    padding-bottom:33px;
+    padding-left:20px;
+    padding-right:20px;
+    border-radius:20px;
+    background-color:#F1FBFA;
+    width:50%;
+}
+.chooseOutCont2{
+    padding-top:33px;
+    padding-bottom:33px;
+    padding-left:20px;
+    padding-right:20px;
+    border-radius:20px;
+    background-color:#FFF6F7;
+    width:50%;
+}
+.chooseOutCont3{
+    padding-top:33px;
+    padding-bottom:33px;
+    padding-left:20px;
+    padding-right:20px;
+    border-radius:20px;
+    background-color:#FFF9E5;
+    width:50%;  
+}
+.chooseOutCont4{
+    padding-top:33px;
+    padding-bottom:33px;
+    padding-left:20px;
+    padding-right:20px;
+    border-radius:20px;
+    background-color:#F8F5FE;
+    width:50%;  
+}
+.chooseHeadText1{
+    font-family: Inter;
+font-size: 24px;
+font-weight: 700;
+line-height: 32px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:#009945;
+}
+.chooseDescText1{
+    font-family: Inter;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 21.78px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color:#211F1F;
+}
+.picChooseCont1{
+    width:60%;
+    background-color:#D9FFEA;
+    padding-left:5%;
+    padding-right:5%;
+    padding-top:5%;
+    padding-bottom:5%;
+    border-radius:20px;
+}
+.chooseHeadText2{
+    font-family: Inter;
+font-size: 24px;
+font-weight: 700;
+line-height: 32px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:#F93C65;
+}
+.chooseDescText2{
+    font-family: Inter;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 21.78px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color:#211F1F;
+}
+.picChooseCont2{
+    width:60%;
+    background-color:#FFEBEB;
+    padding-left:5%;
+    padding-right:5%;
+    padding-top:5%;
+    padding-bottom:5%;
+    border-radius:20px;
+}
+
+.chooseHeadText3{
+    font-family: Inter;
+font-size: 24px;
+font-weight: 700;
+line-height: 32px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:#EEBC41;
+}
+.chooseDescText3{
+    font-family: Inter;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 21.78px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color:#211F1F;
+}
+.picChooseCont3{
+   width:60%;
+    background-color:#FFEED2;
+    padding-left:5%;
+    padding-right:5%;
+    padding-top:5%;
+    padding-bottom:5%;
+    border-radius:20px;
+}
+
+.chooseHeadText4{
+    font-family: Inter;
+font-size: 24px;
+font-weight: 700;
+line-height: 32px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:#020065;
+}
+.chooseDescText4{
+    font-family: Inter;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 21.78px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color:#211F1F;
+}
+.picChooseCont4{
+    width:60%;
+    background-color:#E8EBFF;
+    padding-left:5%;
+    padding-right:5%;
+    padding-top:5%;
+    padding-bottom:5%;
+    border-radius:20px;
+}
+.levelSeven{
+    margin-top:90px;
+}
+.levelEight{
+    margin-top:40px;
+}
+.approachText{
+    font-family: Inter;
+font-size: 36px;
+font-weight: 500;
+line-height: 63.98px;
+text-align: center;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:#100A5C;
+
+}
+.approachDesc{
+    padding-left:8%;
+    padding-right:8%;
+font-family: Inter;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+text-align: center;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:#000000;
+
+}
+.widthImageCont{
+    width:26%;
+}
+.widthTopLayer{
+    width:50%;
+}
+.visionTextNew{
+    display:none;
+}
+.intText{
+    font-family: Inter;
+font-size: 24px;
+font-weight: 700;
+line-height: 32px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+}
+.whyChooImg{
+    height: 70px;
+}
+.hideInWebAb{
+    display: none;
+}
+.hideInMobAb{
+    display: flex;
+}
+@media (max-width: 800px) {
+    .hideInMobAb{
+        display: none;
+    }
+    
+    .hideInWebAb{
+        display: flex;
+    }
+    .whyChooImg{
+        height: 60px;
+    }
+    .levelSeven{
+        margin-top:50px;
+        font-family: Inter;
+font-size: 18px;
+font-weight: 500;
+line-height: 21.78px;
+text-align: center;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+    }
+    .levelEight{
+        font-family: Inter;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        text-align: left;
+        text-underline-position: from-font;
+        text-decoration-skip-ink: none;
+        margin-top:20px;
+         
+    }
+    .picChooseCont1{
+        width:100px;
+        height:80px;
+        padding:15px;
+        border-radius:12px;
+    }
+    .picChooseCont2{
+        width:100px;
+        height:80px;
+        padding:15px;
+        border-radius:12px; 
+    }
+    .picChooseCont3{
+        width:100px;
+        height:80px;
+        padding:15px;
+        border-radius:12px; 
+    }
+    .picChooseCont4{
+        width:100px;
+        height:80px;
+        padding:15px;
+        border-radius:12px; 
+    }
+    .chooseHeadText1{
+        font-family: Inter;
+font-size: 14.77px;
+font-weight: 700;
+line-height: 19.7px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+    }
+    .chooseHeadText2{
+        font-family: Inter;
+font-size: 14.77px;
+font-weight: 700;
+line-height: 19.7px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+    }
+ 
+    .chooseHeadText3{
+        font-family: Inter;
+font-size: 14.77px;
+font-weight: 700;
+line-height: 19.7px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+    }
+    .chooseHeadText4{
+        font-family: Inter;
+font-size: 14.77px;
+font-weight: 700;
+line-height: 19.7px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+    }
+    .chooseDescText1{
+        font-family: Inter;
+font-size: 12px;
+font-weight: 400;
+line-height: 14.52px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+    }
+    .chooseDescText2{
+        font-family: Inter;
+font-size: 12px;
+font-weight: 400;
+line-height: 14.52px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+    }
+    .chooseDescText3{
+        font-family: Inter;
+font-size: 12px;
+font-weight: 400;
+line-height: 14.52px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+    }
+    .chooseDescText4{
+        font-family: Inter;
+font-size: 12px;
+font-weight: 400;
+line-height: 14.52px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+    }
+    .belowChooseText{
+        margin-top:15px;
+        gap:36px;
+    }
+    .chooseText{
+        font-family: Inter;
+font-size: 18px;
+font-weight: 500;
+line-height: 21.78px;
+text-align: center;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+    }
+    .chooseRows{
+        gap:36px;
+    }
+    .levelSix{
+        padding-left:16px;
+        padding-right:16px;
+        margin-top:30px;
+    }
+    .imageContValues{
+        width:43px;
+        height:40px;
+        padding-left:10px;
+        padding-top:8px;
+        padding-bottom:8px;
+        padding-right:10px;
+    }
+   .marginVal{
+    flex-direction:column;
+    gap:20px;
+    margin-top:20px;
+   } 
+   .widthImageCont{
+    width:100%;
+   }
+   .topLevel{
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    flex-direction:column;
+   }
+   .widthTopLayer{
+    width:100%;
+
+   }
+   .levelTwo{
+    flex-direction:column;
+    margin-top:31px;
+   }
+   .levelThree{
+    flex-direction:column;
+    margin-top:50px;
+   }
+   .visionText{
+    text-align: left;
+   }
+   .visionTextDesc{
+    text-align: left;
+   }
+   .levelFour{
+    margin-top: 0px;
+    flex-direction:column;
+   }
+   .aboutUsText{
+    font-family: Inter;
+font-size: 26px;
+font-weight: 500;
+line-height: 31.47px;
+text-align: center;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+margin-top:-100px;
+
+   }
+   .aboutUsMissionText{
+    font-family: Inter;
+    font-size: 26px;
+    font-weight: 500;
+    line-height: 31.47px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    margin-top:-30px;
+   }
+   .aboutTextDesc{
+    font-family: Inter;
+font-size: 14px;
+font-weight: 400;
+line-height: 16.94px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+   }
+   .visionTextDesc{
+    font-family: Inter;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16.94px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+   }
+   .visionText{
+  display:none;
+
+   }
+   .visionTextNew{
+    display:block;
+    font-family: Inter;
+    font-size: 26px;
+    font-weight: 500;
+    line-height: 31.47px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    margin-top:-80px;
+   }
+   .chooseRows{
+    height:auto;
+    flex-direction:column;
+   }
+   .chooseOutCont1{
+    padding-left:12px;
+    padding-right:12px;
+    padding-top:20px;
+    padding-bottom:20px;
+    width:100%;
+   }
+   .chooseOutCont2{
+    padding-left:12px;
+    padding-right:12px;
+    padding-top:20px;
+    padding-bottom:20px;
+    width:100%;
+   }
+   .chooseOutCont3{
+    padding-left:12px;
+    padding-right:12px;
+    padding-top:20px;
+    padding-bottom:20px;
+    width:100%;
+   }
+   .chooseOutCont4{
+    width:100%;
+    padding-left:12px;
+    padding-right:12px;
+    padding-top:20px;
+    padding-bottom:20px;
+   }
+   .valuesText{
+    font-family: Inter;
+font-size: 18px;
+font-weight: 500;
+line-height: 21.78px;
+text-align: center;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+   }
+   .intText{
+    font-family: Inter;
+font-size: 18px;
+font-weight: 700;
+line-height: 21.78px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+   }
+   .descValText{
+    font-family: Inter;
+font-size: 14px;
+font-weight: 400;
+line-height: 24px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+   }
+   .descValText{
+    margin-top:0px;
+   }
+   .levelFive{
+    padding-top:20px;
+    padding-bottom:20px;
+    padding-left:16px;
+    padding-right:16px;
+    margin-top:30px;
+   }
+   .aboutThirdMargin{
+    margin-top:-100px;
+   }
+   .aboutFourthMargin{
+    margin-top:-30px;
+   }
+   .marginHelperImageTwo{
+    margin-top:100px;
+   }
+
+}

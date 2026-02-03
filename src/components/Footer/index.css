@@ -1,0 +1,163 @@
+.footerCont{
+    padding-left:100px;
+    padding-right:100px;
+    padding-top:40px;
+    padding-bottom:40px;
+    background-image: url('../../assets/footerBg.svg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    color:white;
+    margin-top:60px;
+}
+.gapTopFooter{
+    gap:41px;
+    padding-top:20px;
+    padding-bottom:20px;
+    border-bottom:3px solid #009945;
+}
+.gapRightTopFooter{
+    gap:35px;
+}
+.optFooter{
+    font-family: Inter;
+font-size: 16px;
+font-weight: 400;
+line-height: 27px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+}
+.secondLayerFooter{
+    margin-top:30px;
+    font-family: Inter;
+font-size: 12px;
+font-weight: 400;
+line-height: 16px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+}
+.thirdLayerFooter{
+    margin-top:24.5px;
+}
+.getInTouchText{
+font-family: Inter;
+font-size: 16px;
+font-weight: 700;
+line-height: 32px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+}
+.numberDiv{
+    font-family: Inter;
+font-size: 16px;
+font-weight: 400;
+line-height: 27px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+}
+.layerFourFooter{
+    margin-top:41px;
+    font-family: Inter;
+font-size: 16px;
+font-weight: 400;
+line-height: 27px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+}
+.mobFooterCont{
+  background-color: #020064;
+    padding-top:24px;
+    padding-bottom:24px;
+    padding-left:16px;
+    padding-right:16px;
+}
+.topMobLayer{
+    padding-top:24px;
+    padding-bottom:24px;
+}
+.twoMobLayer{
+    margin-top:16px;
+}
+.optFootText{
+    font-family: Inter;
+font-size: 12px;
+font-weight: 400;
+line-height: 16px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:white;
+text-decoration: none;
+
+}
+.mobLogos{
+    width: 28px;
+    height: 28px;
+}
+.borderHelpMob{
+    border-bottom:1px solid #009945;
+    padding-bottom:16px;
+}
+.phoenixFootText{
+    font-family: Inter;
+font-size: 12px;
+font-weight: 400;
+line-height: 16px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:white;
+}
+.mobGetText{
+font-family: Inter;
+font-size: 14px;
+font-weight: 600;
+line-height: 24px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:white;
+}
+.numMobText{
+    font-family: Inter;
+font-size: 12px;
+font-weight: 400;
+line-height: 18px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:white;
+}
+.descMobFootText{
+    font-family: Inter;
+font-size: 16px;
+font-weight: 400;
+line-height: 27px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:white;
+}
+.followUsText{
+    font-family: Inter;
+font-weight: 700;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0%;
+color:white;
+}
+
+@media (max-width: 800px) {
+   .mobFooterCont{
+    margin-top:44px;
+   } 
+}

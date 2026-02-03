@@ -1,0 +1,100 @@
+.gamingText{
+    font-family: Inter;
+font-weight: 600;
+font-size: 15.52px;
+line-height: 23.28px;
+letter-spacing: 0%;
+color:#020065;
+}
+.heightSol{
+    height: auto;
+}
+
+.supportText{
+    font-family: Inter;
+font-weight: 400;
+font-size: 10.35px;
+line-height: 12.52px;
+letter-spacing: 0%;
+color:#888888;
+
+}
+
+.cardMainOut{
+border-top-left-radius:11px;
+border-top-right-radius:11px;
+
+
+}
+.contOut{
+    max-width:307px;
+    /* box-shadow:1px 0px 0px rgba(0,0,0.2); */
+}
+/* Scoped styles for images inside SliderWeb */
+#slider-web .slider-web-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+
+  .bottomPart{
+    height: 23%;
+    gap:6px;
+    width: 290.5px;
+    padding-left:11px;
+    padding-right:11px;
+    background-color:white;
+    padding-top:5px;
+    padding-bottom:17px;
+    border-bottom-left-radius:11px;
+    border-bottom-right-radius:11px;
+
+
+}
+
+@media (min-width: 801px) {
+    .contOut:hover {
+        transform: scale(1.05);
+        transition: transform 0.3s ease-in-out;
+    }
+}
+.coverImg{
+    background-size: contain;
+}
+@media (max-width: 1300px) {
+    .coverImage{
+        object-fit: cover !important;
+    }
+}
+
+
+  @media (max-width: 800px) {
+    .contOut{
+        width: 250px;
+    }
+    .bottomPart{
+        height: 28%;
+    }
+ .heightSol{
+
+    height: 312px;
+ }
+ 
+ .bottomPart{
+    height: auto;
+    gap:6px;
+    width: auto;
+    padding-left:11px;
+    padding-right:11px;
+    background-color:white;
+    padding-top:5px;
+    margin-left: 0px;
+    padding-bottom:17px;
+    border-bottom-left-radius:11px;
+    border-bottom-right-radius:11px;
+
+}
+
+}

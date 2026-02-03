@@ -1,0 +1,195 @@
+.topLevel1{
+    padding-top:57px;
+    padding-left:50px;
+    padding-right:50px;
+    background-color:#F0F6ED;
+}
+.font-inter{
+    font-family: Inter;
+}
+.welcomePhoenixText{
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 72.61px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    
+    }
+    .revolTransText{
+        font-family: Inter;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color:#565656;
+    margin-top:20px;
+    }
+    .formSection{
+        padding-left:8%;
+        padding-right:8%;
+        margin-top:60px;
+        gap:56px;
+    }
+
+    .headOfcText{
+        font-family: Inter;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 32px;
+        text-align: left;
+        text-underline-position: from-font;
+        text-decoration-skip-ink: none;
+        color:#100A5C;
+    }
+    .ofcDescText{
+    font-family: Inter;
+font-size: 16px;
+font-weight: 400;
+line-height: 27px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:#808080;
+
+    }
+.contactUsText{
+    font-family: Inter;
+font-size: 36px;
+font-weight: 700;
+line-height: 63.98px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:#100A5C;
+
+}
+.contactDescText{
+font-family: Inter;
+font-size: 16px;
+font-weight: 400;
+line-height: 27px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:#808080;
+
+}
+.getInTouch{
+    width:50%;
+}
+.contactFormCont{
+    width:50%;
+    background-color:#E6E6F0;
+    border-radius:10px;
+}
+.contactUsTextCont{
+    width:50%;
+}
+.headPaddingContactUs{
+    gap:16px;
+}
+.contactUsImage{
+    width:50%;
+}
+.contactUsImageWeb{
+    display:none;
+}
+.marginHeadOffice{
+    margin-top:40px;
+}
+
+@media (max-width: 800px) {
+
+    .marginHeadOffice{
+        margin-top:24px;
+    }
+    .contactUsImageWeb{
+        display:flex;
+        margin-top: 40px;
+    }
+    .contactUsImage{
+        display:none;
+    }
+    .headPaddingContactUs{
+        gap:7px;
+    }
+    .contactUsTextCont{
+        width:100%;
+    }
+    .contactUsText{
+        font-family: Inter;
+font-size: 24px;
+font-weight: 700;
+line-height: 32px;
+text-align: center;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+    }
+    .contactDescText{
+font-family: Inter;
+font-size: 14px;
+font-weight: 400;
+line-height: 16px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+margin-top: 20px;
+
+    }
+    .headOfcText{
+        font-family: Inter;
+font-size: 16px;
+font-weight: 600;
+line-height: 24px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+    }
+    .ofcDescText{
+font-family: Inter;
+font-size: 12px;
+font-weight: 400;
+line-height: 16px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+    }
+    .getInTouch{
+        width:100%;
+    }
+  .topLevel1{
+    flex-direction:column;
+    padding-left:20px;
+    padding-right:20px;
+    padding-bottom:20px;
+  }  
+  .welcomePhoenixText{
+    font-family: Inter;
+font-size: 34px;
+font-weight: 700;
+line-height: 43.57px;
+text-align: center;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+/* padding-left:20px;
+padding-right:20px; */
+
+  }
+  .formSection{
+    flex-direction:column;
+    padding-left:4%;
+    padding-right:4%;
+    margin-top:10px;
+    gap:35px;
+    padding-bottom:30px;
+  }
+  .contactFormCont{
+    width:100%;
+  }
+}

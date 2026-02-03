@@ -1,0 +1,104 @@
+.paddingCardSec:hover {
+  background-size: cover;
+  background-position: center;
+  border: 1px solid #979797;
+  box-shadow: 12px 53px 100px -11px #e6e6f0;
+  background-color: #f9f9fe;
+}
+.paddingCardSec {
+  width: 386px;
+  padding: 40px;
+  border-radius: 20px;
+}
+.tokensText {
+  font-family: Inter;
+  font-size: 22.09px;
+  font-weight: 600;
+  line-height: 29.45px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: black;
+  height: 60px;
+  margin-top: 30px;
+}
+.advText {
+  font-family: Inter;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22.09px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #000000;
+  margin-top: 12px;
+}
+.secSize {
+  height: 230px;
+}
+.secImage {
+  height: 200px;
+  width: auto;
+}
+
+.multiText {
+  font-family: Inter;
+  font-size: 14.03px;
+}
+.multiMar {
+  margin-top: 12px;
+}
+@media (max-width: 800px) {
+  .paddingCardSec {
+    padding: 20px;
+    margin-top: 20px;
+    /* box-shadow: 8.17px 36.07px 68.06px -7.49px #E6E6F0; */
+  }
+  .paddingCardSec {
+    width: 100%;
+  }
+  .tokensText {
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 15.04px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    margin-top: 20px;
+  }
+
+  .advText {
+    font-family: Inter;
+    font-size: 9px;
+    font-weight: 400;
+    line-height: 15.03px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    margin-top: -30px;
+  }
+  .multiText {
+    font-family: Inter;
+    font-size: 9px;
+    font-weight: 400;
+    line-height: 12.25px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+  }
+  .multiMar {
+    margin-top: 5px;
+  }
+  .iconSize {
+    height: 13px;
+    width: 13px;
+  }
+  .secSize {
+    height: 132px;
+  }
+  .secImage {
+    height: auto;
+    max-height: 100%;
+  }
+}

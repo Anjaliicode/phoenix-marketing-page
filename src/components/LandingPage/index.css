@@ -1,0 +1,696 @@
+.encText {
+  font-family: Inter;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: black;
+}
+.marqueeParent {
+  height: 50px;
+  background-color: #ecf4e9;
+}
+.marquee {
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+  width: 100%;
+  background-color: #ecf4e9;
+}
+
+.marquee-content {
+  height: 50px;
+  background-color: #ecf4e9;
+  display: flex;
+  gap: 6rem;
+  animation: marquee-scroll 50s linear infinite;
+  width: max-content;
+}
+
+/* Duplicate the content to ensure a continuous loop */
+.marquee-content::after {
+  content: attr(data-text);
+  display: flex;
+}
+
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.thirdLayer {
+  margin-top: 60px;
+  font-family: Inter;
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 43.57px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #100a5c;
+}
+.fourthLayer {
+  margin-top: 32px;
+}
+.fifthLayer {
+  margin-top: 110px;
+  font-family: Inter;
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 63.98px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #100a5c;
+}
+.sixthLayer {
+  margin-top: 48px;
+  gap: 14px;
+}
+.seventhLayer {
+  margin-top: 60px;
+  padding-top: 51px;
+  padding-left: 90px;
+  padding-right: 90px;
+  padding-bottom: 51px;
+  background-color: #e6e6f0;
+}
+.centCont {
+  padding-left: 34px;
+}
+.revolText {
+  font-family: Inter;
+  font-size: 43.67px;
+  font-weight: 700;
+  line-height: 49.21px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #020065;
+}
+.expText {
+  font-family: Inter;
+  font-size: 12.65px;
+  font-weight: 400;
+  line-height: 16.27px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #020065;
+  margin-top: 25px;
+  padding-left: 10%;
+  padding-right: 19%;
+  width: 700px;
+}
+.contRevol {
+  padding-top: 21px;
+}
+.btnCont {
+  margin-top: 40px;
+  gap: 18px;
+  padding-right: 11%;
+}
+.reqDemBtn {
+  font-family: Inter;
+  font-size: 10.84px;
+  font-weight: 700;
+  line-height: 16.27px;
+  text-align: centet;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #020065;
+  height: 38px;
+  width: 170px;
+  border-radius: 6px;
+  border: 1px solid #020065;
+}
+.startTodayBtn {
+  font-family: Inter;
+  font-size: 10.84px;
+  font-weight: 700;
+  line-height: 16.27px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: white;
+  background-color: #020064;
+  height: 38px;
+  width: 170px;
+  border-radius: 6px;
+}
+.eighthLayer {
+  font-family: Inter;
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 63.98px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #100a5c;
+  margin-top: 110px;
+}
+.ninthLayer {
+  margin-top: 36px;
+}
+.tenthLayer {
+  margin-top: 100px;
+}
+.trustedText {
+  font-family: Inter;
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 63.98px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #100a5c;
+}
+.eleventhLayer {
+  margin-top: 36px;
+  gap: 10%;
+  padding-top: 80px;
+  padding-bottom: 80px;
+  padding-left: 10%;
+  padding-right: 10%;
+  background-color: #e6e6f0;
+  border-radius: 20px;
+}
+.bankingText {
+  font-family: Inter;
+  font-size: 25.49px;
+  font-weight: 500;
+  line-height: 30.85px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: black;
+}
+.paddingNewLayer {
+  padding-left: 100px;
+  padding-right: 100px;
+}
+.paddingNewLayerSpecial {
+  padding-left: 100px;
+}
+.twelfthLayer {
+  margin-top: 100px;
+  padding-top: 76px;
+}
+.readyText {
+  font-family: Inter;
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 88px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: white;
+  padding-left: 20%;
+  padding-right: 20%;
+}
+.joinText {
+  font-family: Inter;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: white;
+}
+.reqDemoReady {
+  height: 56px;
+  width: 200px;
+  background-color: #049949;
+  color: white;
+  margin-top: 24px;
+  border-radius: 8px;
+}
+.thirteenthLayer {
+  font-family: Inter;
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 63.98px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #100a5c;
+  margin-top: 40px;
+}
+.fourteenthLayer {
+  margin-top: 37px;
+}
+.paddingFaqCont {
+  padding-top: 16px;
+  padding-left: 26px;
+  padding-right: 26px;
+  padding-bottom: 16px;
+  border-radius: 8px;
+  background-color: #f9f9fe;
+}
+.questionFaq {
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #100a5c;
+}
+.secondLayer1 {
+  padding-left: 15%;
+  padding-right: 15%;
+  margin-top: 29px;
+  gap: 20px;
+}
+
+.firstLayer {
+  padding-top: 90px;
+}
+.simpifyText {
+  font-family: Inter;
+  font-size: 54.49px;
+  font-weight: 700;
+  line-height: 65.39px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #100a5c;
+  margin-bottom: 80px;
+  width: auto;
+  padding-right: 50px;
+}
+.streamLineText {
+  font-family: Inter;
+  font-size: 14.63px;
+  font-weight: 400;
+  line-height: 21.28px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #848484;
+  margin-top: 5px;
+}
+.escrowExpertText {
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 20.69px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  width: 296px;
+  height: 48px;
+  margin-top: 34px;
+  border-radius: 7px;
+  background-color: #020064;
+  color: white;
+}
+.escrowExpertTextMob {
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 20.69px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  width: 296px;
+  height: 48px;
+  margin-top: 31px;
+  border-radius: 7px;
+  background-color: #020064;
+  color: white;
+}
+.partnerText {
+  font-family: Inter;
+  font-size: 14.1px;
+  font-weight: 700;
+  line-height: 17.07px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #100a5c;
+}
+.lineDiv {
+  margin-top: 35px;
+}
+
+.imageMain {
+  width: auto;
+}
+.hideInWeb {
+  display: none;
+}
+@media (max-width: 1200px) {
+  .firstLayer {
+    flex-direction: column;
+  }
+}
+/* 
+@media (min-width: 1000px) {
+.tenthLayer{
+  margin-top: 230px;
+}
+} */
+
+@media (max-width: 1000px) {
+  .hideInMob {
+    display: none;
+  }
+  .paddingNewLayer {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  .paddingNewLayerSpecial {
+    padding-left: 19px;
+    padding-right: 19px;
+  }
+
+  .simpifyText {
+    width: 100%;
+    margin-bottom: 31px;
+    font-family: Inter;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 43.2px;
+    text-align: left;
+    text-underline-position: from-font;
+    padding-right: 0px;
+    text-decoration-skip-ink: none;
+  }
+
+  .streamLineText {
+    font-family: Inter;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 13.96px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+  }
+  .lineDiv {
+    margin-top: 24px;
+  }
+  .imageMain {
+    width: 100%;
+  }
+  .hideInWeb {
+    display: block;
+  }
+  .partnerText {
+    font-family: Inter;
+    font-size: 18.59px;
+    font-weight: 700;
+    line-height: 22.49px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+  }
+}
+
+.section {
+  opacity: 0;
+  transform: translateY(50px);
+  transition:
+    opacity 0.6s ease-out,
+    transform 0.6s ease-out;
+}
+
+.section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.revolText {
+  width: 650px;
+}
+
+.solutionsSection {
+  margin-top: 60px;
+  padding-left: 8%;
+  padding-right: 8%;
+  padding-bottom: 40px;
+  padding-top: 30px;
+  border-radius: 14px;
+  background-color: #e6e6f0;
+}
+
+/* .owl-dots{
+  margin-top: 10px;
+} */
+.slick-dots {
+  bottom: -25px; /* Adjust positioning */
+}
+.slick-dots li button:before {
+  font-size: 10px;
+  color: #100a5c; /* Match theme color */
+  opacity: 0.25;
+}
+.slick-dots li.slick-active button:before {
+  opacity: 1;
+  color: #100a5c;
+}
+.solText {
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 36px;
+  line-height: 63.98px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #100a5c;
+}
+.bottomLayerSol {
+  margin-top: 40px;
+}
+@media (max-width: 800px) {
+  .secondLayer {
+    padding-left: 3%;
+    padding-right: 3%;
+  }
+  .thirdLayer {
+    font-family: Inter;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 21.78px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    margin-top: 44px;
+  }
+  .sixthLayer {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+  }
+  .seventhLayer {
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 52px;
+    padding-bottom: 52px;
+  }
+  .revolText {
+    width: auto;
+    font-family: Inter;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 29.05px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+  }
+  .centCont {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .btnCont {
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-top: 40px;
+    flex-direction: column;
+  }
+  .reqDemBtn {
+    width: 100%;
+    font-family: Inter;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 16.27px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+  }
+  .fifthLayer {
+    font-family: Inter;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 21.78px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    margin-top: 40px;
+  }
+  .startTodayBtn {
+    width: 100%;
+    font-family: Inter;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 16.27px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+  }
+  .mobRevolCont {
+    background-color: white;
+    padding-top: 21px;
+    padding-bottom: 21px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 18px;
+  }
+  .expText {
+    font-family: Inter;
+    font-size: 12.65px;
+    font-weight: 400;
+    line-height: 16.27px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    width: auto;
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+  .questionFaq {
+    font-family: Inter;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 16.94px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+  }
+  .faqText {
+    font-family: Inter;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 16px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+  }
+  .eighthLayer {
+    font-family: Inter;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 23.54px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+
+    margin-top: 44px;
+  }
+  .trustedText {
+    font-family: Inter;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 23.54px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+  }
+  .tenthLayer {
+    margin-top: 60px;
+  }
+  .eleventhLayer {
+    padding-top: 26px;
+    padding-bottom: 26px;
+    flex-direction: column;
+  }
+  .bankingText {
+    font-family: Inter;
+    font-size: 15.17px;
+    font-weight: 500;
+    line-height: 18.36px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+  }
+  .idfcImage {
+    width: 126px;
+  }
+  .mitcoinImage {
+    width: 282px;
+    margin-top: 40px;
+  }
+  .readyText {
+    font-family: Inter;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 36.31px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+  .joinText {
+    font-family: Inter;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    margin-top: 20px;
+  }
+  .reqDemoReady {
+    width: 250px;
+    height: 40px;
+    font-family: Inter;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+  }
+  .twelfthLayer {
+    padding-top: 110px;
+    padding-bottom: 110px;
+    margin-top: 60px;
+  }
+  .thirteenthLayer {
+    font-family: Inter;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 43.54px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    margin-top: 40px;
+  }
+  .secondLayer1 {
+    padding-left: 16px;
+    padding-right: 16px;
+    margin-top: 20px;
+  }
+}
+@media (max-width: 352px) {
+  .simpifyText {
+    width: 100%;
+    margin-bottom: 31px;
+    font-family: Inter;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 43.2px;
+    text-align: left;
+    text-underline-position: from-font;
+    padding-right: 0px !important;
+    text-decoration-skip-ink: none;
+  }
+}

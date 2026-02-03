@@ -1,0 +1,258 @@
+.freqText{
+    font-family: Inter;
+font-size: 60px;
+font-weight: 700;
+line-height: 72.61px;
+text-align: center;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+}
+.freqDescText{
+    font-family: Inter;
+font-size: 16px;
+font-weight: 400;
+line-height: 27px;
+text-align: center;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:#565656;
+}
+.topLayer{
+    padding-left:5%;
+    padding-right:5%;
+    padding-top:7%;
+    padding-bottom:5%;
+    background-color:#F0F6ED;
+}
+.secondLayer{
+    padding-left:5%;
+    padding-right:5%;
+    margin-top:29px;
+    gap:20px;
+}
+.thirdLayer{
+    padding-left:5%;
+    padding-right:5%;
+}
+.searchCont{
+    padding-left:25%;
+    padding-right:25%;
+    margin-top:60px;
+}
+.searcBtn{
+padding-top:16px;
+padding-bottom:16px;
+padding-left:72.5px;
+padding-right:72.5px;
+border-radius:8px;
+background-color:#020064;
+color:white;
+font-family: Inter;
+font-size: 16px;
+font-weight: 700;
+line-height: 24px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+}
+
+.searchContInn{
+width:100%;
+border:1px solid #CCCCCC;
+border-radius:8px;
+}
+.thirdLayer{
+    margin-top:80px;
+}
+.needHelpText{
+    font-family: Inter;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 63.98px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none; 
+    
+}
+
+.needHelpWidth{
+    width:30%;
+}
+.helpDescText{
+font-family: Inter;
+font-size: 16px;
+font-weight: 400;
+line-height: 27px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:#666666;
+width:80%;
+}
+.phoneTextFaq{
+    font-family: Inter;
+font-size: 16px;
+font-weight: 600;
+line-height: 24px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:black;
+}
+.phoneFaq{
+    font-family: Inter;
+font-size: 16px;
+font-weight: 400;
+line-height: 27px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:black;
+}
+.faqText{
+    font-family: Inter;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+color:#808080;     
+}
+.questionFaq{
+    font-family: Inter;
+font-size: 16px;
+font-weight: 500;
+line-height: 24px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:#100A5C;
+}
+.paddingFaqCont{
+    padding-top:16px;
+    padding-left:26px;
+    padding-right:26px;
+    padding-bottom:16px;
+    border-radius:8px;
+    background-color:#F9F9FE;
+}
+.freqTextMob{
+    display:none;
+}
+.faqImage{
+    display:block;
+}
+.faqImageMob{
+    display:none;
+}
+.flexPhoneNumber{
+    display:flex;
+    flex-direction:row;
+    gap:100px;
+}
+.openFaqBorder {
+    border: 1px solid #979797; /* Adjust color as needed */
+    transition: border 0.3s ease-in-out;
+  }
+  
+
+@media (max-width: 800px) {
+  
+.searchContInn{
+    width:100%;
+}
+.searchCont{
+padding-left:3%;
+padding-right:3%;
+margin-top:30px;
+}
+.searcBtn{
+display:none;
+}
+.freqText{
+  display:none;
+}
+.freqTextMob{
+    display:block;
+    font-family: Inter;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 43.57px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color:#009945;
+    
+}
+.faqImage{
+    display:none;
+}
+.faqImageMob{
+    display:block;
+}
+.secondLayer{
+    padding-left:3%;
+    padding-right:3%;
+}
+.freqDescText{
+    text-align:left;
+}
+.thirdLayer{
+    margin-top:30px;
+    flex-direction:column;
+}
+.flexPhoneNumber{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    margin-top:40px;
+}
+.needHelpWidth{
+    width:100%;
+}
+.phoneDivPadding{
+    padding-left:10px;
+}
+.callFaqCont{
+    width:36px;
+    height:36px;
+}
+.phoneFaq{
+font-family: Inter;
+font-size: 16px;
+font-weight: 400;
+line-height: 27px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+}
+.phoneTextFaq{
+font-family: Inter;
+font-size: 16px;
+font-weight: 600;
+line-height: 24px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+margin-top:-1px;
+}
+.needHelpText{
+    font-family: Inter;
+font-size: 18px;
+font-weight: 700;
+line-height: 21.78px;
+text-align: center;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+}
+
+.helpDescText{
+    text-align:center;
+    width:100%;
+}
+  }
+  

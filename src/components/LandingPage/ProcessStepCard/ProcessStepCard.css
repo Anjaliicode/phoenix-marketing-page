@@ -1,0 +1,52 @@
+.numTop{
+    font-family: Inter;
+font-size: 64.53px;
+font-weight: 700;
+line-height: 114.7px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:#D6DAD5;
+}
+.validateText{
+    font-family: Inter;
+font-size: 15.7px;
+font-weight: 600;
+line-height: 19px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color:#565656;
+margin-top:15px;
+height:50px;
+
+}
+.imageSec{
+    margin-top:20px;
+    /* height:230px; */
+}
+.paddingContWork{
+    width:300px;
+    border-radius:8px;
+    padding-left:10px;
+    padding-right:10px;
+}
+
+@media (max-width: 800px) {
+    .paddingContWork{
+        width:auto;  
+    }
+    .validateText{
+        font-family: Inter;
+      font-size: 15.7px;
+      font-weight: 600;
+      line-height: 19px;
+      text-align: left;
+      text-underline-position: from-font;
+      text-decoration-skip-ink: none;
+      margin-top: -10px;
+      
+      }
+
+}
+
